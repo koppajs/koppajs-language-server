@@ -22,16 +22,16 @@ The maintained integration fixture uses the published packages:
 | Package                        | Minimum tested version |
 | ------------------------------ | ---------------------- |
 | `@koppajs/koppajs-core`        | `3.1.0`                |
-| `@koppajs/koppajs-router`      | `0.2.0`                |
+| `@koppajs/koppajs-router`      | `0.2.1`                |
 | `@koppajs/koppajs-vite-plugin` | `2.0.1`                |
-| `@koppajs/koppajs-kpa-check`   | `0.2.2`                |
+| `@koppajs/koppajs-kpa-check`   | `0.2.3`                |
 | `vite`                         | `8.3.5`                |
 
 These are development-only compatibility targets, not server runtime dependencies.
 The fixture verifies production compilation and diagnostic agreement, not browser
 mounting or router navigation. LSP behavior is separately covered by the stdio suite.
 The server requires language-core `^0.2.2` and validates its exact minimum
-`0.2.2`. The KPA Check 0.2.2 compatibility target declares `^0.2.2`; the
+`0.2.2`. The KPA Check 0.2.3 compatibility target declares `^0.2.2`; the
 lockfile resolves its compatible core dependency to the same `0.2.2` release.
 
 The Node.js engine policy is `^22.13.0 || ^24.0.0 || >=26.0.0`, matching

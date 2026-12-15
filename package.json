@@ -1,6 +1,6 @@
 {
   "name": "@koppajs/koppajs-language-server",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Language Server Protocol adapter for KoppaJS language tooling.",
   "license": "Apache-2.0",
   "repository": {
@@ -46,8 +46,8 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@koppajs/koppajs-core": "^3.1.0",
-    "@koppajs/koppajs-kpa-check": "^0.2.2",
-    "@koppajs/koppajs-router": "^0.2.0",
+    "@koppajs/koppajs-kpa-check": "^0.2.3",
+    "@koppajs/koppajs-router": "^0.2.1",
     "@koppajs/koppajs-vite-plugin": "^2.0.1",
     "@types/node": "^22.20.5",
     "@typescript-eslint/eslint-plugin": "^8.72.1",

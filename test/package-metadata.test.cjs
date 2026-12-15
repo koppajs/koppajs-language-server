@@ -13,7 +13,7 @@ test('package manifest publishes the scoped server package against the released 
   const packageManifest = readPackageManifest();
 
   assert.equal(packageManifest.name, '@koppajs/koppajs-language-server');
-  assert.equal(packageManifest.version, '0.2.1');
+  assert.equal(packageManifest.version, '0.2.2');
   assert.equal(
     packageManifest.dependencies['@koppajs/koppajs-language-core'],
     '^0.2.2',

@@ -180,8 +180,8 @@ Common commands:
 - `npm run release:check`
 - `npm run validate`
 
-Compatibility is checked against Core 3.1.0, Router 0.2.0, Vite plugin 2.0.1,
-and KPA Check 0.2.2 through a production build and shared diagnostics fixture.
+Compatibility is checked against Core 3.1.0, Router 0.2.1, Vite plugin 2.0.1,
+and KPA Check 0.2.3 through a production build and shared diagnostics fixture.
 These packages are development-only test dependencies; the server stays a thin
 adapter over language-core. Browser mounting and router navigation are not
 covered by this check.
