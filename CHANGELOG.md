@@ -16,6 +16,12 @@ This section is intentionally empty.
 
 ---
 
+## 0.2.2
+
+- Require language-core `^0.2.2` for English diagnostics and validate against KPA Check 0.2.3, Core 3.1.0, Router 0.2.1, and Vite plugin 2.0.1.
+
+---
+
 ## 0.2.1
 
 - require language-core `^0.2.1` and validate the exact 0.2.1 minimum

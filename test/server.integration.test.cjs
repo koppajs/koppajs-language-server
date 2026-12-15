@@ -461,7 +461,10 @@ test('watched-file invalidation refreshes diagnostics for affected open document
   );
 
   assert.equal(missingPropDiagnostic.source, 'koppa-diagnostics');
-  assert.match(missingPropDiagnostic.message, /title/);
+  assert.match(
+    missingPropDiagnostic.message,
+    /Required prop \[title\] is missing on component/,
+  );
 });
 
 test('language features round-trip over stdio LSP requests', async (t) => {
@@ -916,7 +919,7 @@ test('imported TypeScript bindings resolve and rename locally over stdio LSP', a
   assert.equal(changesForUri(renameEdit, helperUri).length, 0);
 });
 
-test('core 0.2.1 slot and prop diagnostics round-trip over stdio LSP', async (t) => {
+test('language-core slot and prop diagnostics round-trip over stdio LSP', async (t) => {
   const session = new LspServerSession(process.cwd());
   const workspaceDirectory = fs.mkdtempSync(
     path.join(os.tmpdir(), 'koppajs-language-server-integration-'),

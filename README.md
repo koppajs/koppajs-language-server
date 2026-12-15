@@ -153,7 +153,7 @@ await client.start();
 ## Local Development
 
 The repository consumes the published
-`@koppajs/koppajs-language-core@^0.2.1` package directly from npm.
+`@koppajs/koppajs-language-core@^0.2.2` package directly from npm.
 
 Requirements:
 
@@ -180,8 +180,8 @@ Common commands:
 - `npm run release:check`
 - `npm run validate`
 
-Compatibility is checked against Core 3.0.11, Router 0.1.8, Vite plugin 2.0.0,
-and KPA Check 0.2.0 through a production build and shared diagnostics fixture.
+Compatibility is checked against Core 3.1.0, Router 0.2.1, Vite plugin 2.0.1,
+and KPA Check 0.2.3 through a production build and shared diagnostics fixture.
 These packages are development-only test dependencies; the server stays a thin
 adapter over language-core. Browser mounting and router navigation are not
 covered by this check.
