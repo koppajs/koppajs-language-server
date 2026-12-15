@@ -12,7 +12,7 @@ not every internal refactor.
 
 ## [Unreleased]
 
-This section is intentionally empty.
+- Require language-core `^0.2.2` for English diagnostics and validate against KPA Check 0.2.2, Core 3.1.0, Router 0.2.0, and Vite plugin 2.0.1.
 
 ---
 

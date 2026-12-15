@@ -16,7 +16,7 @@ test('package manifest publishes the scoped server package against the released 
   assert.equal(packageManifest.version, '0.2.1');
   assert.equal(
     packageManifest.dependencies['@koppajs/koppajs-language-core'],
-    '^0.2.1',
+    '^0.2.2',
   );
   assert.equal(
     packageManifest.dependencies['@koppajs/language-core'],
@@ -34,7 +34,7 @@ test('package manifest publishes the scoped server package against the released 
     ),
   );
 
-  assert.equal(coreManifest.version, '0.2.1');
+  assert.equal(coreManifest.version, '0.2.2');
   assert.equal(packageManifest.engines.node, coreManifest.engines.node);
   for (const name of [
     '@koppajs/koppajs-core',
